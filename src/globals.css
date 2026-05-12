@@ -2,12 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  @apply min-h-dvh bg-surface text-zinc-100 antialiased;
+  @apply min-h-dvh bg-surface font-sans text-zinc-100 antialiased;
 }
 
 ::selection {

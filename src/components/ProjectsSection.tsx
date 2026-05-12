@@ -30,33 +30,25 @@ export function ProjectsSection() {
                   </span>
                 ))}
               </div>
-              <div className="mt-6 flex flex-wrap gap-3">
-                {p.link ? (
-                  <a
-                    href={p.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm font-medium text-accent hover:underline"
-                  >
-                    Live demo
-                  </a>
-                ) : null}
-                {p.repo ? (
-                  <a
-                    href={p.repo}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm font-medium text-zinc-400 hover:text-zinc-200"
-                  >
-                    Source
-                  </a>
-                ) : null}
-                {!p.link && !p.repo ? (
-                  <span className="text-xs text-zinc-500">
-                    Live URL or repository available on request.
-                  </span>
-                ) : null}
-              </div>
+              {p.repo || (!p.link && !p.repo) ? (
+                <div className="mt-6 flex flex-wrap gap-3">
+                  {p.repo ? (
+                    <a
+                      href={p.repo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-medium text-zinc-400 hover:text-zinc-200"
+                    >
+                      Source
+                    </a>
+                  ) : null}
+                  {!p.link && !p.repo ? (
+                    <span className="text-xs text-zinc-500">
+                      Live URL or repository available on request.
+                    </span>
+                  ) : null}
+                </div>
+              ) : null}
             </article>
           ))}
         </div>

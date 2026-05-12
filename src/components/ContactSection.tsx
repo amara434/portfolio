@@ -34,9 +34,8 @@ export function ContactSection() {
           Contact
         </h2>
         <p className="mt-4 max-w-xl text-zinc-400">
-          I welcome conversations about full stack roles, internships, and project-based work. The
-          fastest way to reach me is by email; please include a brief note on timelines and how I
-          can help.
+          I welcome conversations about full stack and frontend roles, remote or onsite. The fastest
+          way to reach me is by email; please include a brief note on timelines and how I can help.
           {hasSocial ? " You may also connect via the profiles listed below." : null}
         </p>
         <div className="mt-10 space-y-4 rounded-2xl border border-zinc-800 bg-surface-raised/50 p-6 sm:p-8">
